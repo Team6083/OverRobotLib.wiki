@@ -1,4 +1,4 @@
-這個類別使用陀螺儀、PID控制機器人朝向特定方位
+這個類別使用陀螺儀、PID控制機器人朝向特定方位移動
 
 Package `org.team6083.lib.auto`
 
@@ -21,4 +21,24 @@ gyroWalker.setTargetAngle(90); //set target to 90 deg
 
 ```java
 gyroWalker.calculate​(0.5, 0.5);
+```
+在計算完成後，使用 `getLeftPower()` & `getRightPower()` 取得左、右馬達輸出值
+
+```java
+double leftSpeed = gyroWalker.getLeftPower();
+double rightSpeed = gyroWalker.getRightPower();
+```
+
+# 調整PID參數
+
+目前 `GyroWalker` 只有支援 kP, kI，還不支援kD控制。
+
+使用 `setkP()` & `setkI()` 設定 kP, kI。
+
+```java
+double kP = 0.001;
+double kI = 0.005;
+
+gyroWalker.setkP(kP);
+gyrowalker.setkI(kI);
 ```

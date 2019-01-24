@@ -2,7 +2,7 @@
 
 Package `org.team6083.lib.auto`
 
-# 建立 `EncoderWalker` 物件
+# 建立EncoderWalker物件
 
 `EncoderWalker` 需要左、右側的Encoder計算機器人行走距離。
 

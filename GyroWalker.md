@@ -2,7 +2,7 @@
 
 Package `org.team6083.lib.auto`
 
-# 建立 `GyroWalker` 物件
+# 建立GyroWalker物件
 
 建構式 `GyroWalker(Gyro gyro)`
 
@@ -23,7 +23,7 @@ GyroWalker gyroWalker = new GyroWalker(gyro);
 gyroWalker.setTargetAngle(90); //set target to 90 deg
 ```
 
-# 使用 `GyroWalker` 控制
+# 使用GyroWalker控制
 
 使用 `calculate​(double leftSetPower, double rightSetPower)` 計算PID的輸出值
 ( `leftSetPower` , `rightSetPower` 是原始的左、右輪的速度)

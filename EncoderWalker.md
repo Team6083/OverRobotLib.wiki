@@ -40,6 +40,17 @@ encWalker.walk(10);
 // this have to be called periodically 
 ```
 
+計算完後，用 `getLeftSpeed()`、`getRightSpeed()` 取得左、右的輸出值。
+
+```java
+double leftSpeed = encWalker.getLeftSpeed();
+double rightSpeed = encWalker.getRightSpeed();
+
+// set the output speed to the drive system
+m_left.set(leftSpeed);
+m_right.set(rightSpeed);
+```
+
 在走完之後，Encoder會停止輸出，此時需要手動重設Encoder以及EncoderWalker，才可以繼續使用。
 
 # 重設EncoderWalker

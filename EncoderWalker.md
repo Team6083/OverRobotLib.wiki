@@ -51,7 +51,7 @@ m_left.set(leftSpeed);
 m_right.set(rightSpeed);
 ```
 
-在走完之後，Encoder會停止輸出，此時需要手動重設Encoder以及EncoderWalker，才可以繼續使用。
+在走完之後，Encoder會輸出0，此時需要手動重設Encoder以及EncoderWalker，才可以繼續使用。
 
 # 重設EncoderWalker
 

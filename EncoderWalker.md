@@ -29,7 +29,7 @@ EncoderWalker encWalker = new EncoderWalker(leftEnc, rightEnc, EncoderWalker.Mod
 EncoderWalker是使用 `Encoder.getDistance()` 取得目前距離，所以需要先設定好Encoder的 `distance per pulse` EncoderWalker才會正確判斷距離。
 
 `distance per pulse` 說明請參考 **Setting Encoder Parameters** 段落:
-<http://wpilib.screenstepslive.com/s/currentCS/m/java/l/599717-encoders-measuring-rotation-of-a-wheel-or-other-shaft>
+<https://docs.wpilib.org/en/latest/docs/software/sensors/encoders-software.html#configuring-encoder-parameters>
 
 # 使用Encoder走指定距離
 

@@ -10,7 +10,7 @@ OverRobotLib JavaDocs:
 
 ## 使用 **GradleRIO**
 
-加入以下幾行到 **build.gradle** 的 `repositories`
+加入以下幾行到 **settings.gradle** 的 `repositories`
 
 ```gradle
 jcenter()

@@ -10,12 +10,24 @@ OverRobotLib JavaDocs:
 
 ## 使用 **GradleRIO**
 
-加入以下幾行到 **settings.gradle** 的 `repositories`
+加入以下幾行到 **build.gradle** 的 `repositories`
 
 ```gradle
 jcenter()
 maven{
     url "https://dev.imjac.in/maven"
+}
+```
+
+如果沒有 `repositories` 的話，就在 `dependencies` 區塊的前面自行加上
+Example.
+
+```
+repositories {
+    jcenter()
+    maven{
+        url "https://dev.imjac.in/maven"
+    }
 }
 ```
 

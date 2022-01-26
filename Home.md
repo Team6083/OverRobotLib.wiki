@@ -6,7 +6,7 @@ OverRobotLib JavaDocs:
 # Add this library to your project
 
 **目前最新版本**
-[ ![Download](https://api.bintray.com/packages/team6083/OverRobotLib/OverRobotLib/images/download.svg) ](https://bintray.com/team6083/OverRobotLib/OverRobotLib/_latestVersion)
+https://github.com/Team6083/OverRobotLib/packages/1217719
 
 ## 使用 **GradleRIO**
 
@@ -32,6 +32,6 @@ repositories {
 另外，在 `dependencies` 加入以下( `<version>` 是版本名稱)
 
 ```gradle
-compile 'com.github.team6083:overrobotlib:<version>'
+compile 'com.github.team6083.overrobotlib:<version>'
 ```
 這樣就可以使用 `OverRobotLib` 了

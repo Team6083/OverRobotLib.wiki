@@ -13,9 +13,8 @@ OverRobotLib JavaDocs:
 加入以下幾行到 **build.gradle** 的 `repositories`
 
 ```gradle
-jcenter()
-maven{
-    url "https://dev.imjac.in/maven"
+maven {
+        url = uri("https://maven.pkg.github.com/team6083/overrobotlib")
 }
 ```
 
@@ -24,9 +23,8 @@ Example.
 
 ```
 repositories {
-    jcenter()
-    maven{
-        url "https://dev.imjac.in/maven"
+    maven {
+        url = uri("https://maven.pkg.github.com/team6083/overrobotlib")
     }
 }
 ```
@@ -34,6 +32,6 @@ repositories {
 另外，在 `dependencies` 加入以下( `<version>` 是版本名稱)
 
 ```gradle
-compile 'com.github.team6083:OverRobotLib:<version>'
+compile 'com.github.team6083:overrobotlib:<version>'
 ```
 這樣就可以使用 `OverRobotLib` 了

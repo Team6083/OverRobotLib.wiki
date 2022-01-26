@@ -32,6 +32,6 @@ repositories {
 另外，在 `dependencies` 加入以下( `<version>` 是版本名稱)
 
 ```gradle
-compile 'com.github.team6083.overrobotlib:<version>'
+compile 'com.github.team6083:overrobotlib:<version>'
 ```
 這樣就可以使用 `OverRobotLib` 了

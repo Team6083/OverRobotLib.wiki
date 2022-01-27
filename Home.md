@@ -6,7 +6,7 @@ OverRobotLib JavaDocs:
 # Add this library to your project
 
 **目前最新版本**
-https://github.com/Team6083/OverRobotLib/packages/1217719
+![Latest version](https://maven-badges.herokuapp.com/maven-central/io.github.team6083/overrobotlib/badge.svg)
 
 ## 使用 **GradleRIO**
 
@@ -14,7 +14,7 @@ https://github.com/Team6083/OverRobotLib/packages/1217719
 
 ```gradle
 maven {
-        url = uri("https://maven.pkg.github.com/team6083/overrobotlib")
+    mavenCentral()
 }
 ```
 
@@ -24,7 +24,7 @@ Example.
 ```
 repositories {
     maven {
-        url = uri("https://maven.pkg.github.com/team6083/overrobotlib")
+        mavenCentral()
     }
 }
 ```
@@ -32,6 +32,6 @@ repositories {
 另外，在 `dependencies` 加入以下( `<version>` 是版本名稱)
 
 ```gradle
-compile 'com.github.team6083:overrobotlib:<version>'
+compile 'io.github.team6083:overrobotlib:<version>'
 ```
 這樣就可以使用 `OverRobotLib` 了

@@ -6,7 +6,7 @@ OverRobotLib JavaDocs:
 # Add this library to your project
 
 **目前最新版本**
-![Latest version](https://maven-badges.herokuapp.com/maven-central/io.github.team6083/overrobotlib/badge.svg)
+![Latest version](https://img.shields.io/maven-central/v/io.github.team6083/overrobotlib)
 
 ## 使用 **GradleRIO**
 
